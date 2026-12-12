@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Relay — One Story, Whole Planet</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header>
+  <h1>📞 The Relay</h1>
+  <p class="tag">One story. Whole planet. Strangers continue it, chapter by chapter — an agent keeps it coherent.</p>
+  <p class="seed-note">Prototype: opening + first 4 chapters are seeded demo data (simulated stranger contributions). Add yours below — the agent processes it live.</p>
+</header>
+<main>
+  <section id="story"><h2>The Living Novel</h2><div id="chapters"></div></section>
+  <aside>
+    <section id="contribute"><h2>Continue the story</h2>
+      <label>Your name <input id="author" placeholder="e.g. Priya"></label>
+      <label>Where on Earth? <input id="place" placeholder="e.g. Pune, India"></label>
+      <label>Your chapter (~60 seconds spoken)
+        <textarea id="text" rows="6" maxlength="1800" placeholder="Continue from the last chapter. Mention Mara, answer a question, raise a new one…"></textarea></label>
+      <div class="row"><span id="count">0 / 1800</span><button id="submit">Hand it to the agent →</button></div>
+      <p id="error" role="alert"></p>
+    </section>
+    <section id="trace"><h2>Agent at work</h2><ol id="trace-list"><li class="idle">Waiting for the next stranger…</li></ol></section>
+    <section id="bible"><h2>Story Bible</h2><div id="bible-body"></div></section>
+  </aside>
+</main>
+<footer>Open source (MIT) · Built for the Cognizant Open Agentic Web Challenge · The story never ends — it relays.</footer>
+<script src="data/story.js"></script><script src="src/agent.js"></script><script src="src/app.js"></script>
+</body></html>

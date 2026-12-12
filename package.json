@@ -1,0 +1,1 @@
+{"description":"One story, whole planet — a living novel written by strangers, kept coherent by an agent.","license":"MIT","name":"the-relay","scripts":{"start":"python3 -m http.server 8767","test":"node --test tests/agent.test.js"},"version":"1.0.0"}
